@@ -1,8 +1,8 @@
 flask
 pandas
-scikit-learn
+scikit-learn==1.6.1
 matplotlib
 seaborn
-joblib
+joblib==1.6.0
 gunicorn
 ucimlrepo
