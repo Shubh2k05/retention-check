@@ -1,0 +1,94 @@
+{
+ "features": [
+  "Age at enrollment",
+  "Admission grade",
+  "Tuition fees up to date",
+  "Debtor",
+  "Scholarship holder",
+  "Curricular units 1st sem (enrolled)",
+  "Curricular units 1st sem (approved)",
+  "Curricular units 1st sem (grade)",
+  "Curricular units 1st sem (without evaluations)"
+ ],
+ "best": "Logistic Regression",
+ "n_students": 4424,
+ "n_train": 3539,
+ "n_test": 885,
+ "outcome_counts": {
+  "Graduate": 2209,
+  "Dropout": 1421,
+  "Enrolled": 794
+ },
+ "results": [
+  {
+   "Model": "Logistic Regression",
+   "Accuracy": 0.6938,
+   "Precision": 0.6803,
+   "Recall": 0.6715,
+   "F1 Score": 0.6585
+  },
+  {
+   "Model": "Random Forest",
+   "Accuracy": 0.6893,
+   "Precision": 0.6686,
+   "Recall": 0.6683,
+   "F1 Score": 0.6553
+  },
+  {
+   "Model": "Decision Tree",
+   "Accuracy": 0.6475,
+   "Precision": 0.638,
+   "Recall": 0.6259,
+   "F1 Score": 0.6157
+  }
+ ],
+ "report": {
+  "Dropout": {
+   "precision": 0.823,
+   "recall": 0.623,
+   "f1-score": 0.709,
+   "support": 284.0
+  },
+  "Enrolled": {
+   "precision": 0.362,
+   "recall": 0.629,
+   "f1-score": 0.46,
+   "support": 159.0
+  },
+  "Graduate": {
+   "precision": 0.855,
+   "recall": 0.762,
+   "f1-score": 0.806,
+   "support": 442.0
+  },
+  "macro avg": {
+   "precision": 0.68,
+   "recall": 0.672,
+   "f1-score": 0.658,
+   "support": 885.0
+  }
+ },
+ "accuracy": 0.694,
+ "labels": [
+  "Dropout",
+  "Enrolled",
+  "Graduate"
+ ],
+ "confusion": [
+  [
+   177,
+   83,
+   24
+  ],
+  [
+   26,
+   100,
+   33
+  ],
+  [
+   12,
+   93,
+   337
+  ]
+ ]
+}

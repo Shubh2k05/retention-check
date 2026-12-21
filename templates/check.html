@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block body %}
+<p class="mu" style="margin:0 0 18px">See a student’s estimated chance of dropping out. Answer a few questions for one student, or upload a file to check many students at once.</p>
+<div class="tabs"><button id="t1" class="on">Check one student</button><button id="t2">Check many students</button></div>
+
+<div id="v1" class="card"><div id="wiz"></div><div id="res" hidden></div></div>
+
+<div id="v2" class="card" hidden>
+<b style="font:600 21px var(--serif)">Upload a student file (CSV)</b>
+<p class="mu sm" style="margin:.3em 0">One row per student. The file is read by the server only to calculate the results and is not stored.</p>
+<details><summary>Columns the system needs</summary>
+<ul id="cols" class="sm"></ul>
+<p class="sm mu" style="margin:6px 0 0">Header row to copy:</p><pre id="hdr"></pre>
+<p class="sm mu">Yes/No columns can be 1/0 or yes/no. Other columns are ignored. A column named like student ID or name is shown in the results.</p></details>
+<input type="file" id="file" accept=".csv,.txt,text/csv">
+<div class="err" id="ferr"></div>
+<div id="out" hidden></div>
+</div>
+
+<p class="mu sm note">Predictions come from the best of three models we trained on 4,424 students (UCI dataset). It was right about {{ acc }} times out of 100 on students it had not seen. Treat results as an early signal to offer support, never as a decision about a student.</p>
+<script>const FEATURES = {{ features|tojson }};</script>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+{% endblock %}

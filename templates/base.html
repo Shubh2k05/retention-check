@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% block title %}Student Retention Check{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="mast"><div>
+<small>Group H project</small>
+<h1>Student Retention Check</h1>
+<nav><a href="/" class="{{ 'on' if page=='check' }}">Check students</a><a href="/results" class="{{ 'on' if page=='results' }}">Models and results</a></nav>
+</div></div>
+<main>{% block body %}{% endblock %}</main>
+</body>
+</html>
